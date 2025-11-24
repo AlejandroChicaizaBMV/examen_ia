@@ -1,0 +1,7 @@
+{"demanda": 230, "x1": 42, "x2": 99, "x3": 89, "total": 230, "utilidad": 5750.00}
+{"demanda": 7, "x1": 1, "x2": 3, "x3": 3, "total": 7, "utilidad": 175.00}
+{"demanda": null, "x1": 96, "x2": 144, "x3": 120, "total": 360, "utilidad": 9000.00}
+{"demanda": 250, "x1": 67, "x2": 100, "x3": 83, "total": 250, "utilidad": 6250.00}
+{"demanda": 255, "x1": 68, "x2": 102, "x3": 85, "total": 255, "utilidad": 6375.00}
+{"demanda": 25, "x1": 7, "x2": 10, "x3": 8, "total": 25, "utilidad": 625.00}
+{"demanda": 255, "x1": 68, "x2": 102, "x3": 85, "total": 255, "utilidad": 6375.00}
